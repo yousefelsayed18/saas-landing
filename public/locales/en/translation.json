@@ -1,0 +1,110 @@
+{
+  "navbar": {
+    "Product": "Product",
+    "Pages": "Pages",
+    "Integrations": "Integrations",
+    "Blog": "Blog",
+    "Pricing": "Pricing",
+    "Dark": "Dark Mode",
+    "Light": "Light Mode"
+  },
+  "placeholder": {
+    "email": "Enter your email address"
+  },
+
+  "header": {
+    "new": "New",
+    "introAI": "Introducing AI Automation",
+    "title1": "The Finance Solutions",
+    "title2": "For Your Business",
+    "desc1": "Empower your finance team. The one-stop platform for all financial management",
+    "desc2": "of small and medium-sized businesses.",
+    "placeholder": "Enter your email address",
+    "demo": "Book a Demo",
+    "reviewsText": "1,200+ reviews (4.9 of 5)"
+  },
+  "chart": {
+    "Total Profit": "Total Profit",
+    "+18.23": "+18.23",
+    "$350.240": "$350.240",
+    "Total revenue": "Total revenue",
+    "+28.35": "+28.35",
+    "$400.690": "$400.690",
+    "Product Sold": "Product Sold",
+    "$200.000": "$200.000",
+    "Total Balance": "Total Balance",
+    "v": "$350.0",
+    "Transfer": "Transfer",
+    "Total income": "Total income",
+    "$320.0": "$320.0",
+    "Total Expence": "Total Expence",
+    "$220.0": "$220.0",
+    "Employee": "Employee",
+    "Independent Contractor": "Independent Contractor",
+    "Contracted Employee": "Contracted Employee",
+    "Stakeholders": "Stakeholders",
+    "Product": "Product",
+    "Integration": "Integration",
+    "Demo": "Demo",
+    "Pricing": "Pricing",
+    "Login": "Login"
+  },
+  "cards": {
+    "Make informed decision backed by data through our anlystics tools": "Make informed decision backed by data through our anlystics tools",
+    "Seamlessly collaborate with your team members like never before": "Seamlessly collaborate with your team members like never before",
+    "Take the pain out of book keeping! Wave goodbye to mountains of paperwork and endless email reminders. There’s now a new way ofaccounting": "Take the pain out of book keeping! Wave goodbye to mountains of paperwork and endless email reminders. There’s now a new way ofaccounting",
+    "Monthly Invoice": "MonthlyInvoice",
+    "John Client_download.Pdf": "John Client_download.Pdf",
+    "Michele Leos_download.Pdf": "Michele Leos_download.Pdf",
+    "John Smith_download.Pdf": "John Smith_download.Pdf",
+    "Optimise expense": "Optimise expense",
+    "Management as a teame": "Management as a teame",
+    "Bring harmony to team expenses with budget limits and real-time monitiring. Freedom for your staff. Peace of mind for you.": "Bring harmony to team expenses with budget limits and real-time monitiring. Freedom for your staff. Peace of mind for you.",
+    "Bringg harmony to team expenses with budget limits and real-time monitiring . Freedom for your staff. Peace of mind for you": "Bringg harmony to team expenses with budget limits and real-time monitiring . Freedom for your staff. Peace of mind for you",
+    "Explore more": "Explore more"
+  },
+"slider": {
+  "Testimonial": "Testimonial",
+  "What are people saying": "What are people saying",
+  "Thank you for your trust in Crypt Land! We are grateful for your feedback and are committed to providing the best [products/services offered]. Read what our clients have to say about their experience with us": "Thank you for your trust in Crypt Land! We are grateful for your feedback and are committed to providing the best [products/services offered]. Read what our clients have to say about their experience with us",
+  "quia et suscipit suscipit recusandae consequuntur expedita et cum reprehenderit": "quia et suscipit suscipit recusandae consequuntur expedita et cum reprehenderit",
+  "est rerum tempore vitae sequi sint nihil reprehenderit dolor beatae ea dolores n": "est rerum tempore vitae sequi sint nihil reprehenderit dolor beatae ea dolores n",
+  "et iusto sed quo iure voluptatem occaecati omnis eligendi aut ad voluptatem dolo": "et iusto sed quo iure voluptatem occaecati omnis eligendi aut ad voluptatem dolo"
+},
+"price":{
+  "Pricing":"Pricing",
+  "Find The right plane":"Find The right plane",
+  "Invest in your companys future with our comprehensive financial solution. Contact us for pricing details and see how we can help you streamline your finances and reach your business":"Invest in your companys future with our comprehensive financial solution. Contact us for pricing details and see how we can help you streamline your finances and reach your business",
+  "Basic":"Basic",
+  "Get a professional website designed according to your needs.":"Get a professional website designed according to your needs.",
+  "month":"month",
+  "Get a fully designed Website.":"Get a fully designed Website.",
+  "Webflow Development":"Webflow Development",
+  "Standart integrations":"Standart integrations",
+  "Get Started":"Get Started",
+  "Populer":"Populer",
+  "Pro":"Pro",
+  "Email support":"Email support",
+  "Enterprice":"Enterprice"
+},
+"finbiz":{
+  "Let’s Upgrade your finances experience":"Let’s Upgrade your finances experience",
+  "Request Demo":"Request Demo",
+  "Watch Video":"Watch Video"
+},
+"footer":{
+  "Data analysis software is a type of software tool used for data analysis and reporting":"Data analysis software is a type of software tool used for data analysis and reporting",
+  "Company":"Company",
+  "Service":"Service",
+  "Resources":"Resources",
+  "About us":"About us",
+  "Help":"Help",
+  "Customer Support":"Customer Support",
+  "Terms & Conditions":"Terms & Conditions",
+  "Privacy Policy":"Privacy Policy",
+  "Subscribe to Newsletter":"Subscribe to Newsletter",
+  "Join":"Join",
+  "© Copyright 2024, All Rights Reserved by FinBiz":"© Copyright 2024, All Rights Reserved by FinBiz",
+  "Enter email adress":"Enter email adress"
+}
+}
