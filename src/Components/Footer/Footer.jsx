@@ -72,7 +72,7 @@ export default function Footer() {
               </h4>
             </div>
             <div>
-              <h4 style={{ fontWeight: "bold" }}>Help</h4>
+              <h4 style={{ fontWeight: "bold" }}>{t('footer.Help')}</h4>
               <h4 style={{ fontSize: "13px", color: "#858585" }}>
                 {t("footer.Customer Support")}
               </h4>
